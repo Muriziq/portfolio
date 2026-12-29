@@ -1,0 +1,18 @@
+# Artwork
+
+Created with the built-in image generation tool and exported to `public/astronaut.webp` and `public/orbit.webp` for the web.
+
+## Astronaut
+
+Use case: stylized-concept
+Asset type: high-end 3D character cutout for a creative web developer portfolio
+Primary request: A single exquisitely rendered full-body white-suited astronaut floating in zero gravity, using an open dark graphite laptop. Transparent background. The astronaut is facing to the LEFT of frame in a 3/4 view, leaning back a little as if seated in empty space, helmet near upper right, boots near lower left. One knee up more than the other, relaxed, legs bent with boot soles visible and separated, asymmetrical natural floating pose. Both white gloved hands rest on the laptop, typing. The open laptop sits in their lap. Back of laptop display faces viewer and has a single small white glowing code symbol </> centered on it. Large gorgeous spherical astronaut helmet with glossy mirror black visor, with crisp curved white and luminous violet reflections showing a sliver of a purple planet on the dark reflective visor, no face visible.
+Style: high end polished realistic but slightly stylized 3D product art, octane render. Big round helmet slightly oversized, chunky friendly proportions. Iconic, premium, tactile, finely crafted, crisp. Modern EVA space suit in cool pearl white with muted lilac shadows, dark joints, dark charcoal ribbed details, purple trim and a couple tiny bright orange hardware tabs, small backpack, fine sculpted fabric folds and seams and functional details. Bright white key light from upper left, intense lavender-purple rim light on right outlining the suit, subtle periwinkle bounce lighting from underneath. Strong contrast and clear silhouette for placement on deep black night sky.
+Composition: entire astronaut centered, isolated including both boots helmet and laptop with small margin all around. Square format. No ground, no shadow on ground, no scenery or environmental elements, no stars, no cords or trailing cables, no flags, no brand marks or text. True transparent alpha background.
+
+## Orbit
+
+Use case: stylized-concept
+Asset type: Widescreen 16:9 cinematic outer space environment background texture for web design. No people or lettering.
+Primary request: a restrained, luxurious deep-space vista. The very bottom edge has a huge dark planet's curved horizon stretching across the whole width of frame, as seen in low orbit. The curved horizon is VERY LOW in frame, rising from the bottom left corner toward the right, peaking at 78% down the canvas near the right third. Planet surface is near black indigo, with subtle detailed rocky and swirling cloud textures visible just beneath its luminous atmospheric rim. The rim is a very fine bluish lavender line of glowing light, brighter violet-white near the right side with volumetric soft purple glow like an orbital sunrise. 
+The upper 80% of the image is empty deep near-black outer space with a few hundreds tiny faint stars, very delicate scattered pinpricks. On the right half ONLY there is a soft diffuse, wispy, distant veil of dusky purple nebula dust and a few brighter stars diagonally across the right half behind where an astronaut will be composited later. Left half and top are mostly empty quiet negative space, almost black with very few stars. Beautiful high-budget sci-fi film photography, highly realistic, sublime scale, smooth gradients, muted inky black, violet and lavender. No other planets or moons, no objects, no astronauts, no sun disc, no spaceships, no lens flares, no text, no design elements, no watermark. Landscape wide format.
